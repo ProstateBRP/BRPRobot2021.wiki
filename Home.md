@@ -15,10 +15,8 @@ The goal of the hackason week is to etablish [simulation mode] using https://www
 
 Step 1: Create a CMake environment to compile an example code from TrackerClient in and TrackerServer in BWH. Create CMake in the BRPRobot2001 that compiles CMake's in WPI and BWH directory.
 
-Hint https://github.com/ProstateBRP/CommunicationTest/blob/master/NavigationTestBase.cxx
-https://github.com/ProstateBRP/CommunicationTest/blob/master/TestBase.cxx
--- https://github.com/ProstateBRP/CommunicationTest/blob/master/NavigationTestSimulator.cxx
-https://github.com/ProstateBRP/CommunicationTest/blob/master/RobotTestSimulator.cxx
+Hint 
+https://github.com/ProstateBRP/CommunicationTest/blob/master/CMakeLists.txt
 
 
 Step 2: Add WPI_SIMULATION ON/OFF and BWH_SIMULATION ON/OFF in the parent Cmake, pass it to individual CMakes in BWH and WPI directory, and compile different in ON mode and OFF mode.
