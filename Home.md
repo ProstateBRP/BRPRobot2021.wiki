@@ -15,8 +15,7 @@ The goal of the hackason week is to etablish [simulation mode] using https://www
 
 Step 1: Create a CMake environment to compile an example code from TrackerClient in and TrackerServer in BWH. Create CMake in the BRPRobot2001 that compiles CMake's in WPI and BWH directory.
 
-Rebecca:
-Added String Example CMakeFiles and .cxx files to BRPRobot-bridge-Slicer. Allows us to pull from the GitHub and compile example clients/servers on our individual desktops.
+(Rebecca: Added String Example CMakeFiles and .cxx files to BRPRobot-bridge-Slicer. Allows us to pull from the GitHub and compile example clients/servers on our individual desktops.)
 
 Hint 
 https://github.com/ProstateBRP/CommunicationTest/blob/master/CMakeLists.txt
