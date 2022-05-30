@@ -47,18 +47,15 @@ Step 4:
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
-Software | Category | Version to use | Need building | Dependecies | Tested work under | Links
--- | -- | -- | -- | -- | -- | --
-OS | Other SW
-Prostate BRP Interface | Slicer Scripted Module | Latest | No | Slicer (binary/built from source) | Ubuntu 20.04 LTS | Slicer 4.11 binary | https://github.com/ProstateBRP/BRPRobot2021/tree/main/SNR/SlicerExtension
-  |   |   |  
-  |   |   |  
-SlicerZFrameRegistration | Slicer Loadable Module | Use the latest commit and replaced a folder with Rebecca's code. | Yes | Slicer (built from source) | Ubuntu 20.04 LTS |   | https://github.com/SlicerProstate/SlicerZFrameRegistrationhttps://github.com/ProstateBRP/BRPRobot2021/tree/main/ZFrameRegistration
-SlicerDevelopmentToolbox | Slicer Scripted Modules | https://github.com/QIICR/SlicerDevelopmentToolbox | Yes | Slicer (binary/built from source) | Ubuntu 20.04 LTS |   | https://github.com/QIICR/SlicerDevelopmentToolbox
-SlicerOpenIGTLink | Slicer Loadable Modules | Latest | No (Can be installed from extension manager) | Slicer (built from source) | Ubuntu 20.04 LTS |   | https://github.com/openigtlink/SlicerOpenIGTLink
-SlicerIGT | Slicer Scripted Modules and Loadable Modules | Latest | No | Slicer (built from source)SlicerIGSIO | Ubuntu 20.04 LTS |   | https://github.com/SlicerIGT/SlicerIGT
-Slicer | Application | https://github.com/Slicer/Slicer/releases/tag/v4.11.20210226 | Yes | See link. Note Qt version. | Ubuntu 20.04 LTS |   | https://github.com/Slicer/Slicerhttps://slicer.readthedocs.io/en/latest/developer_guide/build_instructions/index.html
-WPI Robot Front-end | ReactJS Web App | Latest |   |   | Windows 10 |   | WPI AIM Lab Bitbucket
+|Software | Version | Dependencies |
+| -- | -- | --- |
+Ubuntu | 20.04 | |
+Prostate BRP Interface | https://github.com/ProstateBRP/BRPRobot2021/commit/1bbee4f51913bb2463dd64d028c0770b6ef926dc|SlicerZFrameRegistration, SlicerOpenIGTLink|
+SlicerZFrameRegistration | https://github.com/SlicerProstate/SlicerZFrameRegistration/commit/28d43dd19c5052dbcc51ff79a108f91f32e5ea16 replaced a folder with Rebecca's code. | SlicerDevelopmentToolbox |
+SlicerDevelopmentToolbox | TBD https://github.com/QIICR/SlicerDevelopmentToolbox | ? |
+SlicerOpenIGTLink | TBD https://github.com/openigtlink/SlicerOpenIGTLink | ? |
+SlicerIGT | TBD https://github.com/SlicerIGT/SlicerIGT | ? |
+Slicer | https://github.com/Slicer/Slicer/releases/tag/v4.11.20210226 | Qt, etc. |
 
 <!--EndFragment-->
 </body>
