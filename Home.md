@@ -1,3 +1,51 @@
+### Supported builds:
+
+|Software | Version | Dependencies |
+| -- | -- | --- |
+Windows 10 | Visual Studio 17 2022 | |
+Prostate BRP Interface | https://github.com/ProstateBRP/BRPRobot2021/commit/f194071cb8c945800b1eaa507f2b9cc0fa163cc9|SlicerZFrameRegistration, SlicerOpenIGTLink|
+SlicerZFrameRegistration | https://github.com/SlicerProstate/SlicerZFrameRegistration/commit/28d43dd19c5052dbcc51ff79a108f91f32e5ea16 replaced a folder with Rebecca's code. | SlicerDevelopmentToolbox |
+SlicerDevelopmentToolbox | Slicer Extensions Manager or https://github.com/QIICR/SlicerDevelopmentToolbox | - |
+SlicerOpenIGTLink | Slicer Extensions Manager or https://github.com/openigtlink/SlicerOpenIGTLink | - |
+SlicerIGT | Slicer Extensions Manager or https://github.com/SlicerIGT/SlicerIGT | - |
+Slicer | 5.02 Stable: https://github.com/Slicer/Slicer/commit/a4420c378ebe8d84928f10bd3040d48181890a3b | Qt 5.15.2 |
+
+✔️ Builds successfully  
+✔️ Works with test data in simulation  
+➖ Works with physical robot  
+<br/>
+  
+|Software | Version | Dependencies |
+| -- | -- | --- |
+Windows 11 | Visual Studio | |
+Prostate BRP Interface | https://github.com/ProstateBRP/BRPRobot2021/commit/f194071cb8c945800b1eaa507f2b9cc0fa163cc9|SlicerZFrameRegistration, SlicerOpenIGTLink|
+SlicerZFrameRegistration | https://github.com/SlicerProstate/SlicerZFrameRegistration/commit/28d43dd19c5052dbcc51ff79a108f91f32e5ea16 replaced a folder with Rebecca's code. | SlicerDevelopmentToolbox |
+SlicerDevelopmentToolbox | Slicer Extensions Manager or https://github.com/QIICR/SlicerDevelopmentToolbox | - |
+SlicerOpenIGTLink | Slicer Extensions Manager or https://github.com/openigtlink/SlicerOpenIGTLink | - |
+SlicerIGT | Slicer Extensions Manager or https://github.com/SlicerIGT/SlicerIGT | - |
+Slicer | 5.02 Stable: https://github.com/Slicer/Slicer/commit/a4420c378ebe8d84928f10bd3040d48181890a3b | Qt 5.15.2 |
+
+✔️ Builds successfully  
+✔️ Works with test data in simulation  
+➖ Works with physical robot  
+<br/>
+  
+|Software | Version | Dependencies |
+| -- | -- | --- |
+Ubuntu 20.04 | GCC | |
+Prostate BRP Interface | https://github.com/ProstateBRP/BRPRobot2021/commit/f194071cb8c945800b1eaa507f2b9cc0fa163cc9|SlicerZFrameRegistration, SlicerOpenIGTLink|
+SlicerZFrameRegistration | https://github.com/SlicerProstate/SlicerZFrameRegistration/commit/28d43dd19c5052dbcc51ff79a108f91f32e5ea16 replaced a folder with Rebecca's code. | SlicerDevelopmentToolbox |
+SlicerDevelopmentToolbox | Slicer Extensions Manager or https://github.com/QIICR/SlicerDevelopmentToolbox | - |
+SlicerOpenIGTLink | Slicer Extensions Manager or https://github.com/openigtlink/SlicerOpenIGTLink | - |
+SlicerIGT | Slicer Extensions Manager or https://github.com/SlicerIGT/SlicerIGT | - |
+Slicer | 5.02 Stable: https://github.com/Slicer/Slicer/commit/a4420c378ebe8d84928f10bd3040d48181890a3b | Qt 5.15.2 |
+
+➖ Builds successfully  
+➖ Works with test data in simulation  
+➖ Works with physical robot  
+<br/>
+  
+***
 Project Week Oct 15 - Oct 22.
 
 The goal of the project week is to implement the Open IGT Protocol clients/servers using CMake.
@@ -38,24 +86,10 @@ Hint -- https://github.com/ProstateBRP/CommunicationTest/blob/master/RobotSimula
 >> GET_TRANSFORM(CURRENT_POSITION) >>	
 >> GET_STATUS(CURRENT_STATUS) >> ?? CONFIRM COMMAND STRUCTURE FOR STATUS REQUEST	
 
-Step 4: 
-
-
-
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
-|Software | Version | Dependencies |
-| -- | -- | --- |
-Ubuntu | 20.04 | |
-Prostate BRP Interface | https://github.com/ProstateBRP/BRPRobot2021/commit/1bbee4f51913bb2463dd64d028c0770b6ef926dc|SlicerZFrameRegistration, SlicerOpenIGTLink|
-SlicerZFrameRegistration | https://github.com/SlicerProstate/SlicerZFrameRegistration/commit/28d43dd19c5052dbcc51ff79a108f91f32e5ea16 replaced a folder with Rebecca's code. | SlicerDevelopmentToolbox |
-SlicerDevelopmentToolbox | TBD https://github.com/QIICR/SlicerDevelopmentToolbox | ? |
-SlicerOpenIGTLink | TBD https://github.com/openigtlink/SlicerOpenIGTLink | ? |
-SlicerIGT | TBD https://github.com/SlicerIGT/SlicerIGT | ? |
-Slicer | https://github.com/Slicer/Slicer/releases/tag/v4.11.20210226 | Qt, etc. |
 
 <!--EndFragment-->
 </body>
