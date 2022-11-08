@@ -18,7 +18,7 @@ Discussants: Junichi Tokuda, TBA, TBA, TBA
 * 120-150pm: Case review - Franklin King, BWH, Holden Wu, UCLA
 * 150-220pm: Case review - Aiming Lu, Mayo Clinic, Will Grissom, Vanderbilt
 * 220-230pm: Break
-* 230-310pm: Case review - Farid Tavakil, WPI
+* 230-310pm: Case review - Farid Tavakol, WPI
 * 310-350pm: Panel session: Identifying unmet needs, position statement, community effort
 * 350-400pm: Closing remarks 
 
