@@ -12,7 +12,7 @@ This working worship aims to share the system integration strategy for real-time
 * 2) Code review on GitHub
 * 3) Or any other for of visual.
 * PowerPoint presentation can be used, but should be minimal, unless you are in the pilot study phase of a research program to use real-time MRI for robotics and IGT.
-* 10 min talk and 20 min QA. The presentation should be driven by the Question and Answer style.
+* 10 min talk and 20 min QAH (Questions, Answers, and offer to Help).
 
 ## Agenda
 Discussants: Junichi Tokuda, TBA, TBA, TBA
