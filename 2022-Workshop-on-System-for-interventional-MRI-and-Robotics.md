@@ -13,11 +13,12 @@ Format
 * The presentation should be driven by the Question and Answer style.
 
 Agenda
+Discussants: Junichi Tokuda, TBA, TBA, TBA
 * 1-120pm: Welcome and state of art review, Nobuhiko Hata, PhD, Brigham and Women's Hospital
 * 120-150pm: Case review - Franklin King, BWH, Holden Wu, UCLA
 * 150-220pm: Case review - Aiming Lu, Mayo Clinic, Will Grissom, Vanderbilt
 * 220-230pm: Break
-* 230-310pm: Case review - Farid Tavakil (WPI, GE)
+* 230-310pm: Case review - Farid Tavakil, WPI
 * 310-350pm: Panel session: Identifying unmet needs, position statement, community effort
 * 350-400pm: Closing remarks 
 
