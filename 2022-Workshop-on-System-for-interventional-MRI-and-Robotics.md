@@ -12,11 +12,11 @@ Format
 * The presentation should be driven by the Question and Answer style.
 
 Agenda
-1-120pm: Welcome and state of art review, Nobuhiko Hata, PhD, Brigham and Women's Hospital
-120-150pm: Case review - Franklin King (BWH, Siemens), Holden Wu (UCLA, Siemens)
-150-220pm: Case review - Aiming Lu, Mayo Clinic, Will Grissom, Vanderbilt
-220-230pm: Break
-230-310pm: Case review - Farid Tavakil (WPI, GE)
-310-350pm: Panel session: Identifying unmet needs, position statement, community effort
-350-400pm: Closing remarks 
+> 1-120pm: Welcome and state of art review, Nobuhiko Hata, PhD, Brigham and Women's Hospital
+> 120-150pm: Case review - Franklin King (BWH, Siemens), Holden Wu (UCLA, Siemens)
+> 150-220pm: Case review - Aiming Lu, Mayo Clinic, Will Grissom, Vanderbilt
+> 220-230pm: Break
+> 230-310pm: Case review - Farid Tavakil (WPI, GE)
+> 310-350pm: Panel session: Identifying unmet needs, position statement, community effort
+> 350-400pm: Closing remarks 
 
