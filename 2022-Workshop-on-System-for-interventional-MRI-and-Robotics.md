@@ -1,6 +1,6 @@
 # Workshop on System for Interventional MRI and Robotics
 Wednesday, December 7, 2022
-1-330 pm
+1-330 pm EST
 
 ##
 https://partners.zoom.us/my/snrlab
@@ -21,9 +21,9 @@ This working worship aims to **share ** the system integration strategy for real
 Discussants: Junichi Tokuda, TBA, TBA, TBA
 * 1-110pm: Welcome and state-of-the-art review, Nobuhiko Hata, PhD, Brigham and Women's Hospital
 * 110-140pm: Franklin King, BWH, Holden Wu, UCLA
-* 130-200pm: Aiming Lu, Mayo Clinic, Will Grissom, Vanderbilt
-* 200-210pm: Break
-* 210-240pm: Farid Tavakol, WPI, TBD, Children's National
-* 240-310pm: Panel session: Identifying unmet needs, position statement, community effort, white paper
+* 140-210pm: Farid Tavakol, WPI, TBD, Children's National
+* 210-220pm: Break
+* 220-250pm: Aiming Lu, Mayo Clinic, Will Grissom, Vanderbilt
+* 250-310pm: Panel session: Identifying unmet needs, position statement, community effort, white paper
 * 310-330pm: Closing 
 
