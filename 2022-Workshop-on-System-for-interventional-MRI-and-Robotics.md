@@ -22,7 +22,7 @@ Whiteboard link: [https://webwhiteboard.com/board/cgQJJayJKzsgGRafEW6VJn3QVkNcP5
 Discussants: Junichi Tokuda, TBA, TBA, TBA
 * 1-110pm: Welcome and state-of-the-art review, Nobuhiko Hata, PhD, Brigham and Women's Hospital
 * 110-140pm: Franklin King, BWH, Holden Wu, UCLA
-* 140-210pm: Farid Tavakol, WPI, TBD, Children's National
+* 140-210pm: Farid Tavakkolmoghaddam, WPI, TBD, Children's National
 * 210-220pm: Break
 * 220-250pm: Aiming Lu, Mayo Clinic, Will Grissom, Vanderbilt
 * 250-310pm: Panel session: Identifying unmet needs, position statement, community effort, white paper
