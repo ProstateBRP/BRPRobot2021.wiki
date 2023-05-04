@@ -35,9 +35,10 @@ Slicer | 5.02 Stable: https://github.com/Slicer/Slicer/commit/a4420c378ebe8d8492
 Ubuntu 20.04 | GCC | |
 Prostate BRP Interface | https://github.com/ProstateBRP/BRPRobot2021/commit/f194071cb8c945800b1eaa507f2b9cc0fa163cc9|SlicerZFrameRegistration, SlicerOpenIGTLink|
 SlicerZFrameRegistration | https://github.com/SlicerProstate/SlicerZFrameRegistration/commit/28d43dd19c5052dbcc51ff79a108f91f32e5ea16 replaced a folder with Rebecca's code. | SlicerDevelopmentToolbox |
-SlicerDevelopmentToolbox | Slicer Extensions Manager or https://github.com/QIICR/SlicerDevelopmentToolbox | - |
-SlicerOpenIGTLink | Slicer Extensions Manager or https://github.com/openigtlink/SlicerOpenIGTLink | - |
-SlicerIGT | Slicer Extensions Manager or https://github.com/SlicerIGT/SlicerIGT | - |
+SlicerDevelopmentToolbox | Slicer Extensions Manager or https://github.com/QIICR/SlicerDevelopmentToolbox | Slicer |
+SlicerOpenIGTLink | Slicer Extensions Manager or https://github.com/openigtlink/SlicerOpenIGTLink | Slicer |
+SlicerIGT | Slicer Extensions Manager or https://github.com/SlicerIGT/SlicerIGT | SlicerIGSIO, Slicer |
+SlicerIGSIO | Slicer Extensions Manager or https://github.com/IGSIO/SlicerIGSIO | Slicer
 Slicer | 5.02 Stable: https://github.com/Slicer/Slicer/commit/a4420c378ebe8d84928f10bd3040d48181890a3b | Qt 5.15.2 |
 
 ➖ Builds successfully  
