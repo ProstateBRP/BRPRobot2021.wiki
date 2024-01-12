@@ -46,6 +46,97 @@ Slicer | 5.02 Stable: https://github.com/Slicer/Slicer/commit/a4420c378ebe8d8492
 ➖ Works with physical robot  
 <br/>
 ***
+# Testing architecture:
+Robot Communication Test Build:
+https://github.com/ProstateBRP/ProstateRobotCommunication
+Submodule of Prostate Robot repository
+
+Built separately for testing purposes and uses a dummy Prostate Robot
+
+Slicer Communication Test Build:
+(Tentative) Script sends OpenIGTLink commands mimicking 3D Slicer
+
+# Communication Test Scenarios:
+## Normal operation
+1. START_UP sent from Slicer to Robot
+2. ACK sent from Robot to Slicer
+3. STATUS sent from Robot to Slicer
+4. CALIBRATION sent from Slicer to Robot
+5. ACK sent from Robot to Slicer
+6. STATUS sent from Robot to Slicer
+7. TRANSFORM (calibration) sent from Slicer to Robot
+8. ACK sent from Robot to Slicer
+9. STATUS sent from Robot to Slicer
+10. PLANNING sent from Slicer to Robot
+11. ACK sent from Robot to Slicer
+12. STATUS sent from Robot to Slicer
+13. TRANSFORM (target) sent from Slicer to Robot
+14. ACK sent from Robot to Slicer
+15. STATUS sent from Robot to Slicer
+16. TARGETING sent from Slicer to Robot
+17. ACK sent from Robot to Slicer
+18. TRANSFORM (target) sent from Robot to Slicer
+19. STATUS (Reachable) sent from Robot to Slicer
+20. [Tentative] Slicer waits for ACK from Robot to Slicer for end of movement
+21. MOVE sent from Slicer to Robot
+22. ACK sent from Robot to Slicer
+23. STATUS sent from Robot to Slicer
+
+## Improper calibration matrix sent
+1. START_UP sent from Slicer to Robot
+2. ACK sent from Robot to Slicer
+3. STATUS sent from Robot to Slicer
+4. CALIBRATION sent from Slicer to Robot
+5. ACK sent from Robot to Slicer
+6. STATUS sent from Robot to Slicer
+7. Slicer displays Calibration error
+
+## Target sent by Slicer is out of bounds
+1. START_UP sent from Slicer to Robot
+2. ACK sent from Robot to Slicer
+3. STATUS sent from Robot to Slicer
+4. CALIBRATION sent from Slicer to Robot
+5. ACK sent from Robot to Slicer
+6. STATUS sent from Robot to Slicer
+7. TRANSFORM (calibration) sent from Slicer to Robot
+8. ACK sent from Robot to Slicer
+9. STATUS sent from Robot to Slicer
+10. PLANNING sent from Slicer to Robot
+11. ACK sent from Robot to Slicer
+12. STATUS sent from Robot to Slicer
+13. TRANSFORM (target) sent from Slicer to Robot
+14. ACK sent from Robot to Slicer
+15. STATUS sent from Robot to Slicer
+16. TARGETING sent from Slicer to Robot
+17. ACK sent from Robot to Slicer
+18. TRANSFORM (target) sent from Robot to Slicer
+19. STATUS (NOT reachable) sent from Robot to Slicer
+20. Slicer displays error
+
+## Emergency Stop activated during Move to Target
+1. START_UP sent from Slicer to Robot
+2. ACK sent from Robot to Slicer
+3. STATUS sent from Robot to Slicer
+4. CALIBRATION sent from Slicer to Robot
+5. ACK sent from Robot to Slicer
+6. STATUS sent from Robot to Slicer
+7. TRANSFORM (calibration) sent from Slicer to Robot
+8. ACK sent from Robot to Slicer
+9. STATUS sent from Robot to Slicer
+10. PLANNING sent from Slicer to Robot
+11. ACK sent from Robot to Slicer
+12. STATUS sent from Robot to Slicer
+13. TRANSFORM (target) sent from Slicer to Robot
+14. ACK sent from Robot to Slicer
+15. STATUS sent from Robot to Slicer
+16. TARGETING sent from Slicer to Robot
+17. ACK sent from Robot to Slicer
+18. TRANSFORM (target) sent from Robot to Slicer
+19. STATUS (Reachable) sent from Robot to Slicer
+20. EMERGENCY STOP sent from Slicer to Robot
+21. Slicer displays that Robot has stopped
+
+***
 Build Instructions:
 1. Install Slicer from source.
 FINAL: Navigate to: <USER-PATH-TO>/BRPRobot2021/ and copy **ZFrameRegistration** folder.
