@@ -89,7 +89,9 @@ Slicer Communication Test Build:
 4. CALIBRATION sent from Slicer to Robot
 5. ACK sent from Robot to Slicer
 6. STATUS sent from Robot to Slicer
-7. Slicer displays Calibration error
+7. TRANSFORM (calibration) sent from Slicer to Robot
+8. ACK sent from Robot to Slicer
+9. Slicer displays Calibration error
 
 ## Target sent by Slicer is out of bounds
 1. START_UP sent from Slicer to Robot
