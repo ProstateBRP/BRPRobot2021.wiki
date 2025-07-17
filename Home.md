@@ -139,10 +139,9 @@ Slicer Communication Test Build:
 21. Slicer displays that Robot has stopped
 
 ***
-Build Instructions:
-1. Install Slicer from source.
-FINAL: Navigate to: <USER-PATH-TO>/BRPRobot2021/ and copy **ZFrameRegistration** folder.
-Next step: Navigate to <USER-PATH-TO>/SlicerZFrameRegistration/ and replace the **ZFrameRegistration** folder with the folder copied in the previous step by pasting it into the folder's root directory. **NOTE** Make sure you replace the whole folder.
+Install Instructions:
+Requires the [ZFrameRegistrationScripted](https://github.com/SNRLab/ZFrameRegistration-ProstateTemplateBiopsy) module to be added to Slicer. 
+
 ***
 Project Week Oct 15 - Oct 22.
 
